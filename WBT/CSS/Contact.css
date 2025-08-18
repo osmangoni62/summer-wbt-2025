@@ -1,0 +1,92 @@
+body {
+  background-color: rgb(172, 248, 226);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0 15px;
+  color: #000;
+}
+
+h1 {
+  color: #000000;
+  text-align: center;
+  border: 5px solid rgba(26, 2, 63, 0.5);
+  padding: 10px 0;
+  margin-bottom: 30px;
+}
+
+ul {
+  text-align: center;
+  color: rgb(253, 0, 0);
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+ul a {
+  text-decoration: none;
+  color: #1a023f;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+ul a:hover {
+  color: #4caf50;
+}
+
+
+.navbar {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+  background-color: #333;
+  text-align: center;
+  overflow: hidden;
+}
+
+.navbar li {
+  display: inline-block;
+  padding: 14px 20px;
+}
+
+.navbar li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  display: block;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+  background-color: #4caf50;
+  color: #fff;
+  border-radius: 5px;
+}
+
+h4 {
+  font-size: large;
+  text-align: center;
+  letter-spacing: 10px;
+  margin-top: 40px;
+}
+
+h4 a {
+  color: #1a023f;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+h4 a:hover {
+  color: #4caf50;
+}
+
+
+.footer {
+  background-color: #333;
+  color: #ddd;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 0.9rem;
+  margin-top: 60px;
+}

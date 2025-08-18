@@ -1,0 +1,84 @@
+body {
+  background-color: rgb(236, 239, 178);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #333;
+  text-align: center;
+  overflow: hidden;
+}
+
+.navbar li {
+  display: inline-block;
+  padding: 14px 20px;
+}
+
+.navbar li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  display: block;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar li a:hover {
+  background-color: #4CAF50;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.education-block {
+  margin: 30px auto;
+  width: 80%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.school {
+  background-color: #ffe6e6;
+}
+
+.college {
+  background-color: #e6f7ff;
+}
+
+.university {
+  background-color: #e6ffe6;
+}
+
+h3, h4, h5, p {
+  text-align: center;
+}
+
+p {
+  font-size: 16px;
+}
+
+img {
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.social {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.social a {
+  margin: 0 10px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #4CAF50;
+}

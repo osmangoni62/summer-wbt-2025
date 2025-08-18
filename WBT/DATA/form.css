@@ -1,0 +1,82 @@
+body {
+  background-color: #b1fcb7;
+  color: #2b2128;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: #2b2128;
+  padding: 15px;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  text-align: left;
+}
+
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+  padding: 10px 20px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+form input[type="submit"] {
+  background: #2b2128;
+  color: white;
+}
+
+form input[type="reset"] {
+  background: #aaa;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #2b2128;
+  color: white;
+}
+
+footer .social-links a {
+  margin: 0 10px;
+  color: white;
+}

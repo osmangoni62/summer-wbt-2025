@@ -1,0 +1,36 @@
+body
+{
+    background-color: rgba(235, 242, 225, 0.938);
+ 
+}
+h3
+{
+    color: rgb(242, 4, 4);
+  
+}
+form
+{
+
+    align-items: center;
+      
+      
+}
+.form-group {
+  display: flex;
+  align-items: center; 
+  margin-bottom: 15px; 
+}
+
+.form-group label {
+  flex-basis: 320px; 
+  text-align: right; 
+  margin-right: 5px; 
+}
+
+h4
+{
+  color: rgb(12, 7, 7);
+
+  
+}
+
